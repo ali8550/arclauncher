@@ -1,0 +1,387 @@
+{
+  "aboutFlauncher": "حول Arc Launcher",
+  "addCategory": "أضف فئة",
+  "addSection": "إضافة قسم",
+  "alphabetical": "أبجديا",
+  "heroBackdropQuality": "جودة خلفية البطل",
+  "heroBackdropQualityFull": "ممتلىء",
+  "heroBackdropQualityFullDescription": "خلفية واضحة وأعلى تكلفة للذاكرة واستئناف العمل",
+  "heroBackdropQualityBalanced": "متوازن (مستحسن)",
+  "heroBackdropQualityBalancedDescription": "نصف الدقة: متطابقة بصريًا على شاشة التلفزيون، وأنسجة أصغر بمقدار 4 مرات",
+  "heroBackdropQualityPerformance": "أداء",
+  "heroBackdropQualityPerformanceDescription": "دقة الربع: أصغر مساحة للذاكرة",
+  "wallpaperDynamicSources": "المصادر الديناميكية",
+  "wallpaperSourceActive": "نشيط",
+  "appCardHighlightAnimation": "تسليط الضوء على بطاقة التطبيق الرسوم المتحركة",
+  "showFocusBorders": "إظهار حدود التركيز",
+  "focusBorderThickness": "التركيز على سمك الحدود",
+  "focusBorderThin": "دقيق (1.0 ديسيبل)",
+  "focusBorderDefault": "الافتراضي (1.5 ديسيبل)",
+  "focusBorderMedium": "متوسط ​​(2.0 ديسيبل)",
+  "focusBorderBold": "غامق (3.0 ديسيبل)",
+  "appInfo": "معلومات التطبيق",
+  "appKeyClick": "انقر فوق الصوت عند الضغط على المفتاح",
+  "appearanceSettings": "مظهر",
+  "backgroundBlur": "طمس الخلفية",
+  "dockBlur": "قفص الاتهام طمس",
+  "dockDarkBackground": "خلفية قفص الاتهام المظلمة",
+  "dockShadow": "قفص الاتهام الظل",
+  "applications": "التطبيقات",
+  "autoHideAppBar": "إخفاء شريط الحالة تلقائيا",
+  "hideStatusBarInGrid": "إخفاء شريط الحالة في الشبكة",
+  "browseFiles": "تصفح الملفات",
+  "wallpaperProviderSettings": "إعدادات المزود",
+  "wallpaperPluginsNone": "لا أحد",
+  "wallpaperPlugins": "ملحقات ورق الحائط",
+  "noWallpaperPlugins": "لم يتم تثبيت أي مكونات إضافية للخلفية",
+  "backButtonAction": "عمل زر الرجوع",
+  "category": "فئة",
+  "categories": "فئات",
+  "columnCount": "عدد الأعمدة",
+  "date": "تاريخ",
+  "dateAndTimeFormat": "تنسيق التاريخ والوقت",
+  "delete": "حذف",
+  "dialogOptionBackButtonActionDoNothing": "لا تفعل شيئا",
+  "dialogOptionBackButtonActionShowScreensaver": "إظهار شاشة التوقف",
+  "dialogOptionBackButtonActionShowClock": "عرض الساعة",
+  "dialogTextNoFileExplorer": "الرجاء تثبيت مستكشف الملفات من أجل اختيار صورة.",
+  "dialogTitleBackButtonAction": "اختر إجراء زر الرجوع",
+  "disambiguateCategoryTitle": "{title} (الفئة)",
+  "formattedDate": "التاريخ المنسق: {dateString}",
+  "formattedTime": "الوقت المنسق: {timeString}",
+  "gradient": "التدرج",
+  "favoriteApps": "التطبيقات المفضلة",
+  "grid": "شبكة",
+  "height": "ارتفاع",
+  "hide": "يخفي",
+  "hiddenApplications": "التطبيقات المخفية",
+  "launcherSections": "الأقسام",
+  "layout": "تَخطِيط",
+  "loading": "تحميل",
+  "manual": "يدوي",
+  "modifySection": "تعديل القسم",
+  "mustNotBeEmpty": "يجب ألا تكون فارغة",
+  "name": "اسم",
+  "newSection": "قسم جديد",
+  "noDateFormatSpecified": "لم يتم تحديد تنسيق التاريخ",
+  "noTimeFormatSpecified": "لم يتم تحديد تنسيق الوقت",
+  "allApplications": "جميع التطبيقات",
+  "nonTvApplications": "تطبيقات غير تلفزيونية",
+  "open": "يفتح",
+  "orSelectFormatSpecifiers": "أو حدد محددات التنسيق",
+  "picture": "صورة",
+  "removeFrom": "إزالة من {name}",
+  "renameCategory": "إعادة تسمية الفئة",
+  "reorder": "إعادة الترتيب",
+  "row": "صف",
+  "rowHeight": "ارتفاع الصف",
+  "save": "يحفظ",
+  "spacer": "فاصل",
+  "spacerMaxHeightRequirement": "يجب أن يكون أكبر من 0 وأقل من أو يساوي 500",
+  "statusBar": "شريط الحالة",
+  "settings": "إعدادات",
+  "show": "يعرض",
+  "showCategoryTitles": "إظهار عناوين الفئات",
+  "sort": "نوع",
+  "systemSettings": "إعدادات النظام",
+  "updateCheck": "التحقق من وجود تحديثات",
+  "updateNoUpdateTitle": "لا توجد تحديثات متاحة",
+  "updateNoUpdateBody": "أنت بالفعل تستخدم الإصدار الأحدث ({currentVersion}).",
+  "updateAvailableTitle": "التحديث متاح",
+  "updateAvailableBody": "الإصدار {latestVersion} متاح (الحالي: {currentVersion}).",
+  "updateChangelog": "ما هو الجديد",
+  "updateDownloadButton": "تحميل",
+  "updateReadyToInstallTitle": "جاهز للتثبيت",
+  "updateReadyToInstallBody": "تم تنزيل APK للإصدار {latestVersion}. بدء التثبيت الآن؟",
+  "updateInstallButton": "ثَبَّتَ",
+  "updateInstallPermissionTitle": "مطلوب إذن المثبت",
+  "updateInstallPermissionBody": "اسمح لـ Arc Launcher بتثبيت تطبيقات غير معروفة، ثم أعد محاولة التحديث.",
+  "updateOpenPermissionSettingsButton": "افتح إعدادات الأذونات",
+  "updateErrorGeneric": "فشل التحقق من التحديث. يرجى المحاولة مرة أخرى.",
+  "textAboutDialog": "Arc Launcher هو مشغل مفتوح المصدر لأجهزة Android TV، يعتمد على LTvLauncher.\n\nكود المصدر متاح في {repoUrl}.",
+  "textEmptyCategory": "هذه الفئة فارغة.",
+  "time": "وقت",
+  "titleStatusBarSettingsPage": "اختر ما تريد عرضه في شريط الحالة",
+  "tvApplications": "تطبيقات التلفزيون",
+  "type": "يكتب",
+  "typeInTheDateFormat": "اكتب بتنسيق التاريخ",
+  "typeInTheHourFormat": "اكتب بتنسيق الساعة",
+  "uninstall": "إلغاء التثبيت",
+  "wallpaper": "ورق جدران",
+  "withEllipsisAddTo": "اضف إليه...",
+  "dayStartsAt": "يبدأ اليوم في",
+  "nightStartsAt": "يبدأ الليل في",
+  "timeBasedWallpaper": "خلفية على أساس الوقت",
+  "openverseInterval": "فاصلة",
+  "openverseSlideshow": "عرض الشرائح المفتوح",
+  "openverseEnable": "يُمكَِن",
+  "openverseQuery": "استعلام البحث",
+  "openverseQueryHelp": "مصطلحات البحث عن صور Openverse، على سبيل المثال. \"بحيرة جبلية\"",
+  "unsplashSlideshow": "عرض الشرائح Unsplash",
+  "unsplashEnable": "عرض صور Unsplash",
+  "unsplashAccessKey": "مفتاح الوصول Unsplash",
+  "unsplashAccessKeyHelp": "أنشئ تطبيقًا مجانيًا على unsplash.com/developers والصق مفتاح الوصول الخاص به.",
+  "unsplashNotSet": "لم يتم ضبطه",
+  "unsplashInterval": "تغيير كل",
+  "unsplashIntervalMinutes": "{minutes} دقيقة",
+  "slideshowCategories": "فئات",
+  "slideshowDay": "اليوم (6:00 - 18:00)",
+  "slideshowNight": "ليلاً (18:00 - 6:00)",
+  "unsplashPhotoCredit": "الصورة: {author} / Unsplash",
+  "pickDayWallpaper": "اختر خلفية اليوم",
+  "pickNightWallpaper": "اختيار خلفية الليل",
+  "video": "فيديو",
+  "pickDayVideoWallpaper": "اختر فيديو اليوم",
+  "pickNightVideoWallpaper": "اختر فيديو ليلي",
+  "watchNextSectionTitle": "شاهد التالي",
+  "showWatchNextSection": "عرض مشاهدة القسم التالي",
+  "watchNextPermissionTitle": "مشاهدة إذن التالي مطلوب",
+  "watchNextPermissionBody": "السماح بالوصول إلى قوائم التلفزيون لإظهار عناصر متابعة المشاهدة.",
+  "watchNextGrantPermission": "منح الإذن",
+  "watchNextCheckPermission": "تحقق مرة أخرى",
+  "interface": "واجهة",
+  "system": "نظام",
+  "accentColor": "لون مميز",
+  "miscellaneous": "متنوع",
+  "brightnessScheduler": "جدولة السطوع",
+  "screensaverSettings": "إعدادات شاشة التوقف",
+  "screensaverClockStyle": "نمط ساعة شاشة التوقف",
+  "wifiUsagePeriod": "فترة استخدام الواي فاي",
+  "showAppNamesBelowIcons": "إظهار أسماء التطبيقات أسفل الأيقونات",
+  "wifiUsage": "استخدام واي فاي",
+  "networkIndicator": "مؤشر الشبكة",
+  "customName": "الاسم المخصص",
+  "lastUsed": "آخر استخدام",
+  "daily": "يوميًا",
+  "weekly": "أسبوعي",
+  "monthly": "شهريا",
+  "grantPermission": "إذن المنح",
+  "checkStatus": "التحقق من الحالة",
+  "watchNextBigPictureMode": "وضع غامرة",
+  "watchNextBigPictureModeDescription": "أظهر خلفية البطل كاملة العرض باستخدام زر مشاهدة الحركة",
+  "watchNextWatch": "يشاهد",
+  "watchNextResume": "سيرة ذاتية",
+  "watchNextRefresh": "تحديث المحتوى",
+  "watchNextRefreshDescription": "إعادة تحميل التوصيات من موفري الوسائط",
+  "watchNextRefreshed": "شاهد المحتوى التالي المحدث",
+  "watchNextFilterApps": "تطبيقات التصفية",
+  "watchNextFilterAppsDescription": "حدد التطبيقات التي يمكنها عرض المحتوى في \"مشاهدة التالي\".",
+  "watchNextNoApps": "لا توجد تطبيقات وسائط توفر حاليًا محتوى Watch Next",
+  "watchNextShowAllApps": "إظهار كافة التطبيقات المثبتة",
+  "watchNextHideWithoutImages": "اخفاء البرامج بدون صورة",
+  "watchNextHideWithoutImagesDescription": "اعرض فقط البرامج التي توفر ملصقًا أو عملاً فنيًا في الخلفية",
+  "watchNextMaxItems": "برامج الحد الأقصى",
+  "watchNextMaxItemsDescription": "حدد عدد البرامج المعروضة في Watch Next",
+  "watchNextMaxItemsUnlimited": "غير محدود",
+  "redditWallpaper": "خلفية رديت",
+  "redditWallpaperEnable": "عرض خلفيات رديت",
+  "redditSubreddits": "subreddits",
+  "redditSort": "الترتيب حسب",
+  "redditSortHot": "حار",
+  "redditSortTopDay": "الأعلى (اليوم)",
+  "redditSortTopWeek": "الأعلى (هذا الأسبوع)",
+  "redditSortTopMonth": "الأعلى (هذا الشهر)",
+  "redditSortTopAll": "الأعلى (كل الأوقات)",
+  "redditSortNew": "جديد",
+  "redditInterval": "تغيير كل",
+  "redditIntervalMinutes": "{minutes} دقيقة",
+  "redditInterval1Hour": "1 ساعة",
+  "redditIntervalHours": "{hours} ساعة",
+  "redditInterval1Day": "يوم واحد",
+  "redditIntervalDays": "{days} أيام",
+  "redditClientId": "معرف عميل Reddit (اختياري)",
+  "redditClientIdHelp": "خياري. قم بإنشاء تطبيق مثبت على reddit.com/prefs/apps والصق معرفه إذا كانت شبكتك تتطلب ذلك.",
+  "redditChangeNow": "قم بتغيير الخلفية الآن",
+  "redditAddSubreddit": "إضافة subreddit مخصص",
+  "redditSubredditName": "اسم Subreddit (بدون r/)",
+  "redditSubredditAdded": "تمت إضافة موقع رديت الفرعي",
+  "redditSubredditInvalid": "الرجاء إدخال اسم subreddit صالح",
+  "redditWallpaperUpdated": "تم تحديث الخلفية بنجاح",
+  "redditWallpaperFailed": "فشل جلب الخلفية. إذا استمر هذا الأمر، فقم بتكوين معرف عميل Reddit في الإعدادات.",
+  "addToFavorites": "أضف إلى المفضلة",
+  "removeFromFavorites": "إزالة من المفضلة",
+  "addToCategory": "أضف إلى الفئة",
+  "setCustomBanner": "تعيين لافتة مخصصة",
+  "clearCustomBanner": "مسح الشعار المخصص",
+  "customBannerSetFailed": "فشل تعيين البانر: {error}",
+  "customBannerClearFailed": "فشل مسح البانر: {error}",
+  "selectImage": "حدد الصورة",
+  "selectVideo": "حدد فيديو",
+  "mediaItemCount": "عناصر {count}",
+  "noImagesFound": "لم يتم العثور على صور على الجهاز",
+  "noVideosFound": "لم يتم العثور على مقاطع فيديو على الجهاز",
+  "mediaNavigationHint": "لوحة الاتجاهات: التنقل • الرجوع: إلغاء",
+  "mediaSelectionHint": "لوحة الاتجاهات: التنقل • تحديد: تعيين خلفية الشاشة • الرجوع: إلغاء",
+  "mediaPermissionRequired": "مطلوب إذن الوصول إلى الوسائط",
+  "mediaPermissionHelp": "منح الإذن لتصفح الصور ومقاطع الفيديو",
+  "preview": "معاينة",
+  "colorPurple": "أرجواني",
+  "colorTeal": "البط البري",
+  "colorBlue": "أزرق",
+  "colorOrange": "البرتقالي",
+  "colorPink": "لون القرنفل",
+  "colorGreen": "أخضر",
+  "colorWhite": "أبيض",
+  "colorYellow": "أصفر",
+  "colorRed": "أحمر",
+  "colorCyan": "سماوي",
+  "colorIndigo": "نيلي",
+  "colorLime": "الجير",
+  "colorAmber": "العنبر",
+  "colorRose": "وَردَة",
+  "colorIceBlue": "الجليد الأزرق",
+  "clockStyleMinimal": "الحد الأدنى",
+  "clockStyleMinimalDescription": "خط رفيع وأنيق (افتراضي)",
+  "clockStyleBold": "عريض",
+  "clockStyleBoldDescription": "خط سميك ومرئي للغاية",
+  "clockStyleRetro": "الرجعية",
+  "clockStyleRetroDescription": "أحادية المسافة، نمط المحطة الرجعية",
+  "clockStyleElegant": "رائع",
+  "clockStyleElegantDescription": "الخط الرقيق الكلاسيكي",
+  "clockStyleNeon": "نيون",
+  "clockStyleNeonDescription": "رفيع للغاية، طراز متوهج",
+  "clockStylePixel": "بكسل",
+  "clockStylePixelDescription": "جريئة أحادية المسافة، تشعر بالممرات",
+  "clockStyleDigital": "رقمي",
+  "clockStyleDigitalDescription": "عرض أحادي المسافة نظيف",
+  "brightnessPermissionRequired": "الإذن مطلوب",
+  "brightnessPermissionHelp": "للتحكم في السطوع على هذا الجهاز، يجب عليك منح الإذن عبر ADB:",
+  "brightnessExperimentalNotice": "تجريبية: لم يتم اختبار هذه الميزة وقد تتم إزالتها في الإصدارات المستقبلية بناءً على تعليقات المستخدمين.",
+  "brightnessDeviceSupportNote": "ملاحظة: قد لا تدعم بعض أجهزة Android TV التحكم في السطوع على مستوى التطبيق.",
+  "enableBrightnessScheduler": "تمكين المجدول",
+  "currentBrightnessSlot": "الحالي: {slot}",
+  "brightnessSlotMorning": "6 صباحًا - 9 صباحًا",
+  "brightnessSlotDay": "9 صباحًا - 3 مساءً",
+  "brightnessSlotAfternoon": "3 مساءً - 6 مساءً",
+  "brightnessSlotEvening": "6 مساءً - 10 مساءً",
+  "brightnessSlotNight": "10 مساءً - 6 صباحًا",
+  "@disambiguateCategoryTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "@formattedDate": {
+    "placeholders": {
+      "dateString": {
+        "type": "String"
+      }
+    }
+  },
+  "@formattedTime": {
+    "placeholders": {
+      "timeString": {
+        "type": "String"
+      }
+    }
+  },
+  "@removeFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@updateNoUpdateBody": {
+    "placeholders": {
+      "currentVersion": {
+        "type": "String"
+      }
+    }
+  },
+  "@updateAvailableBody": {
+    "placeholders": {
+      "latestVersion": {
+        "type": "String"
+      },
+      "currentVersion": {
+        "type": "String"
+      }
+    }
+  },
+  "@updateReadyToInstallBody": {
+    "placeholders": {
+      "latestVersion": {
+        "type": "String"
+      }
+    }
+  },
+  "@textAboutDialog": {
+    "placeholders": {
+      "repoUrl": {
+        "type": "String"
+      }
+    }
+  },
+  "@unsplashIntervalMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "@unsplashPhotoCredit": {
+    "placeholders": {
+      "author": {
+        "type": "String"
+      }
+    }
+  },
+  "@redditIntervalMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "@redditIntervalHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "@redditIntervalDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "@customBannerSetFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "@customBannerClearFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "@mediaItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@currentBrightnessSlot": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "imagePresetHistory": "آثار تاريخية",
+  "imagePresetBmw": "سيارات BMW",
+  "dhikrTitle": "أذكار",
+  "dhikrTapHint": "اختر ذكرًا واضغط لزيادة العدّاد",
+  "dhikrSubhanallah": "سبحان الله",
+  "dhikrAlhamdulillah": "الحمد لله",
+  "dhikrAllahuakbar": "الله أكبر"
+}

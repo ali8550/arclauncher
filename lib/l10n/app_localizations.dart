@@ -6,6 +6,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
 import 'app_localizations_en.dart';
+import 'app_localizations_ar.dart';
 import 'app_localizations_es.dart';
 import 'app_localizations_tr.dart';
 import 'app_localizations_vi.dart';
@@ -1639,6 +1640,14 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'10 PM - 6 AM'**
   String get brightnessSlotNight;
+
+  String get imagePresetHistory => 'Historic landmarks';
+  String get imagePresetBmw => 'BMW cars';
+  String get dhikrTitle => 'Dhikr';
+  String get dhikrTapHint => 'Select a remembrance, then press to count';
+  String get dhikrSubhanallah => 'Subhan Allah';
+  String get dhikrAlhamdulillah => 'Alhamdulillah';
+  String get dhikrAllahuakbar => 'Allahu Akbar';
 }
 
 class _AppLocalizationsDelegate
@@ -1652,7 +1661,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['en', 'es', 'tr', 'vi', 'zh'].contains(locale.languageCode);
+      <String>['en', 'ar', 'es', 'tr', 'vi', 'zh'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -1661,6 +1670,8 @@ class _AppLocalizationsDelegate
 AppLocalizations lookupAppLocalizations(Locale locale) {
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
+    case 'ar':
+      return AppLocalizationsAr();
     case 'en':
       return AppLocalizationsEn();
     case 'es':

@@ -407,6 +407,13 @@ class SettingsService extends ChangeNotifier {
 
   String get openverseQuery => _sharedPreferences.getString("openverse_query") ?? "nature landscape";
 
+  String get footballApiKey => _sharedPreferences.getString("football_api_key") ?? "";
+
+  Future<void> setFootballApiKey(String value) async {
+    await _sharedPreferences.setString("football_api_key", value.trim());
+    notifyListeners();
+  }
+
   Future<void> setOpenverseSlideshowEnabled(bool value) async {
     await _sharedPreferences.setBool("openverse_slideshow_enabled", value);
     if (value) {

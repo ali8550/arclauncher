@@ -374,5 +374,12 @@
           "type": "String"
         }
       }
-    }
+    },
+    "imagePresetHistory": "Historic landmarks",
+    "imagePresetBmw": "BMW cars",
+    "dhikrTitle": "Dhikr",
+    "dhikrTapHint": "Select a remembrance, then press to count",
+    "dhikrSubhanallah": "Subhan Allah",
+    "dhikrAlhamdulillah": "Alhamdulillah",
+    "dhikrAllahuakbar": "Allahu Akbar"
 }

@@ -32,6 +32,8 @@ import 'package:arclauncher/providers/wallpaper_service.dart';
 import 'package:arclauncher/providers/watch_next_service.dart';
 import 'package:arclauncher/widgets/app_card.dart';
 import 'package:arclauncher/widgets/cached_blur_backdrop.dart';
+import 'package:arclauncher/widgets/dhikr_card.dart';
+import 'package:arclauncher/widgets/daily_info_card.dart';
 import 'package:arclauncher/widgets/category_clean_row.dart';
 import 'package:arclauncher/widgets/category_row.dart';
 import 'package:arclauncher/widgets/dock_contour_painter.dart';
@@ -341,6 +343,8 @@ class _FLauncherState extends State<FLauncher> with WidgetsBindingObserver {
               ),
             ),
         ],
+        SliverToBoxAdapter(child: const DailyInfoCard()),
+        SliverToBoxAdapter(child: const DhikrCard()),
         ..._buildSectionSlivers(
           otherSections,
           firstCategoryAlreadyFound: favoriteApps.isNotEmpty || reserveWatchNextSpace,

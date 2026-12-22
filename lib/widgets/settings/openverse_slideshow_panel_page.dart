@@ -66,6 +66,24 @@ class OpenverseSlideshowPanelPage extends StatelessWidget {
                     onChanged: (value) => settings.setOpenverseSlideshowEnabled(value),
                   ),
                   FocusableSettingsTile(
+                    leading: const Icon(Icons.account_balance_outlined),
+                    title: Text(localizations.imagePresetHistory),
+                    trailing: Text(settings.openverseQuery == 'historic architecture landmarks' ? localizations.wallpaperSourceActive : ''),
+                    onPressed: () async {
+                      await settings.setOpenverseQuery('historic architecture landmarks');
+                      await settings.setOpenverseSlideshowEnabled(true);
+                    },
+                  ),
+                  FocusableSettingsTile(
+                    leading: const Icon(Icons.directions_car_outlined),
+                    title: Text(localizations.imagePresetBmw),
+                    trailing: Text(settings.openverseQuery == 'BMW car' ? localizations.wallpaperSourceActive : ''),
+                    onPressed: () async {
+                      await settings.setOpenverseQuery('BMW car');
+                      await settings.setOpenverseSlideshowEnabled(true);
+                    },
+                  ),
+                  FocusableSettingsTile(
                     leading: const Icon(Icons.search),
                     title: Text(localizations.openverseQuery),
                     trailing: Text(settings.openverseQuery),

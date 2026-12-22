@@ -40,7 +40,7 @@ class OpenverseSlideshow {
   Future<(File, String)?> next(String query) async {
     if (query.trim().isEmpty) return null;
     try {
-      if (_queue.isEmpty && !await _fillQueue(query)) return null;
+      if (_queue.isEmpty && !await _fillQueue(normalizedQuery)) return null;
 
       final image = _queue.removeAt(0);
       final response = await _client.get(Uri.parse(image.imageUrl));
