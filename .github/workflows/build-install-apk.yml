@@ -30,11 +30,18 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
-      - run: flutter build apk --debug --flavor github --target-platform android-arm
+      - name: Create temporary sideload signing key
+        run: keytool -genkeypair -v -keystore android/app/upload-keystore.jks -storepass arctvbuild -keypass arctvbuild -alias arctv -keyalg RSA -keysize 2048 -validity 10000 -dname 'CN=Arc Launcher TV'
+      - name: Build ARMv7 release APK
+        env:
+          SIGNING_KEYSTORE_PASSWORD: arctvbuild
+          SIGNING_KEY_ALIAS: arctv
+          SIGNING_KEY_PASSWORD: arctvbuild
+        run: flutter build apk --release --flavor github --target-platform android-arm
       - uses: actions/upload-artifact@v4
         with:
           name: arclauncher-tv-apk
-          path: build/app/outputs/apk/github/debug/arc-launcher-universal-debug.apk
+          path: build/app/outputs/apk/github/release/arc-launcher-armeabi-v7a-release.apk
           if-no-files-found: error
           retention-days: 7
 
