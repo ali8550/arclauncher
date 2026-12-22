@@ -31,6 +31,7 @@ class OpenverseSlideshow {
   final http.Client _client;
   final List<OpenverseImage> _queue = [];
   int _page = 1;
+  String? _activeQuery;
 
   OpenverseSlideshow(this.cacheDir, {http.Client? client}) : _client = client ?? http.Client();
 
@@ -38,7 +39,13 @@ class OpenverseSlideshow {
   /// [cacheDir] and prunes older files. Returns the saved file and its
   /// creator, or null on any failure (the caller keeps the current wallpaper).
   Future<(File, String)?> next(String query) async {
-    if (query.trim().isEmpty) return null;
+    final normalizedQuery = query.trim();
+    if (normalizedQuery.isEmpty) return null;
+    if (normalizedQuery != _activeQuery) {
+      _activeQuery = normalizedQuery;
+      _queue.clear();
+      _page = 1;
+    }
     try {
       if (_queue.isEmpty && !await _fillQueue(normalizedQuery)) return null;
 
