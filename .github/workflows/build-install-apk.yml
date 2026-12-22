@@ -30,10 +30,11 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
-      - run: flutter build apk --debug --flavor github
+      - run: flutter build apk --debug --flavor github --target-platform android-arm
       - uses: actions/upload-artifact@v4
         with:
           name: arclauncher-tv-apk
           path: build/app/outputs/apk/github/debug/arc-launcher-universal-debug.apk
           if-no-files-found: error
           retention-days: 7
+
